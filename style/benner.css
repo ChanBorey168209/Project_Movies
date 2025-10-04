@@ -1,0 +1,22 @@
+.benner{
+    background-image: url("../assets/image/Header\ .gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 0;
+    height: 90vh !important;
+}
+
+.benner > .opacity{
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.337);
+}
+
+.title_benner{
+    font-size: 80px !important;
+}
